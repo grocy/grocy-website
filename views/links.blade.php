@@ -111,6 +111,16 @@
 			<h2 class="headline mb-3">Articles / written tutorials</h2>
 
 			<div>
+				<h5>Deploy Grocy on Weeny Cloud</h5>
+				<i class="fa-solid fa-arrow-up-right-from-square"></i>
+				<a class="small"
+					href="https://weeny.cloud/deploy/grocy"
+					target="_blank">https://weeny.cloud/deploy/grocy</a>
+			</div>
+
+			<hr class="my-3 py-0">
+
+			<div>
 				<h5>Debian/NGINX/PHP-FPM reference configuration of the official Grocy demo instances (incl. reverse proxy)</h5>
 				<i class="fa-solid fa-arrow-up-right-from-square"></i>
 				<a class="small"
