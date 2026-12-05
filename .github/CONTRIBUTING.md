@@ -1,4 +1,4 @@
-## Website ([grocy.info](https://grocy.info)) related requests
+## Website ([grocy.info](https://grocy.info)) Requests
 &rarr; [Issue Tracker](https://github.com/grocy/grocy-website/issues/new/choose)
 
 ## Grocy Help & Usage Questions
