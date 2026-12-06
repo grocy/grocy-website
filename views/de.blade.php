@@ -45,7 +45,7 @@
 			"@type": "WebSite",
 			"@id": "https://grocy.info/#/schema/WebSite",
 			"url": "https://grocy.info/",
-			"name": "Grocy - ERP beyond your fridge",
+			"name": "Grocy - ERP Beyond Your Fridge",
 			"publisher": {
 				"@type": "Person",
 				"@id": "https://berrnd.de/#/schema/Organization",

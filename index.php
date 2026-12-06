@@ -1,8 +1,8 @@
 <?php
 
-use Psr\Http\Message\ServerRequestInterface as Request;
-use Psr\Http\Message\ResponseInterface as Response;
 use Psr\Container\ContainerInterface as Container;
+use Psr\Http\Message\ResponseInterface as Response;
+use Psr\Http\Message\ServerRequestInterface as Request;
 use Slim\Factory\AppFactory;
 use Slim\Routing\RouteCollectorProxy;
 
@@ -70,7 +70,7 @@ $app->group('', function (RouteCollectorProxy $group)
 			$feed = new Laminas\Feed\Writer\Feed();
 
 			$feed->setTitle('Grocy Changelog & Release History');
-			$feed->setDescription('Grocy - ERP beyond your fridge');
+			$feed->setDescription('Grocy - ERP Beyond Your Fridge');
 			$feed->setLink('https://grocy.info');
 			$feed->setGenerator('grocy-website');
 

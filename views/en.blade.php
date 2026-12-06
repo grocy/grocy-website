@@ -1,6 +1,6 @@
 @extends('layout')
 
-@section('title', 'Grocy - ERP beyond your fridge')
+@section('title', 'Grocy - ERP Beyond Your Fridge')
 @section('lang', 'en')
 
 @section('headerAdditional')
@@ -45,7 +45,7 @@
 			"@type": "WebSite",
 			"@id": "https://grocy.info/#/schema/WebSite",
 			"url": "https://grocy.info/",
-			"name": "Grocy - ERP beyond your fridge",
+			"name": "Grocy - ERP Beyond Your Fridge",
 			"publisher": {
 				"@type": "Person",
 				"@id": "https://berrnd.de/#/schema/Organization",
@@ -56,7 +56,7 @@
 			"@type": "WebPage",
 			"@id": "https://grocy.info/",
 			"url": "https://grocy.info/",
-			"name": "Grocy - ERP beyond your fridge",
+			"name": "Grocy - ERP Beyond Your Fridge",
 			"description": "Grocy is a web-based self-hosted groceries & household management solution for your home. Open Source. Built with passion.",
 			"inLanguage": "en",
 			"isPartOf": {
@@ -118,7 +118,7 @@
 			<div class="row align-items-center d-flex">
 
 				<div class="col-xs-12 col-lg-7">
-					<h1>ERP beyond your fridge</h1>
+					<h1>ERP Beyond Your Fridge</h1>
 					<p class="lead fs-1 mb-2">Grocy is a web-based self-hosted groceries & household management solution for your home.</p>
 					<p class="lead fs-2">Open Source. Built with passion.</p>
 					<p class="mb-2">
