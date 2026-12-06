@@ -7,7 +7,7 @@
 ## Grocy Bug Reports & Feature Requests
 &rarr; [Grocy Issue Tracker](https://github.com/grocy/grocy/issues/new/choose)
 
-## Say thanks
+## Say Thanks
 &rarr; <https://grocy.info/#say-thanks>
 
 ## Pull Requests
