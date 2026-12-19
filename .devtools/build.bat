@@ -10,6 +10,7 @@ mkdir ".deploy\data\viewcache"
 powershell -Command "(gc 'index.php') -Replace '{VERSION}', (git rev-parse --short HEAD) | Out-File -encoding UTF8 '.deploy\index.php'"
 xcopy "sitemap.xml" ".deploy\"
 xcopy "robots.txt" ".deploy\"
+xcopy "SlimBladeView.php" ".deploy\"
 xcopy "StaticFileCacheMiddleware.php" ".deploy\"
 xcopy "favicon.ico" ".deploy\"
 xcopy "views\*.*" ".deploy\views\" /E

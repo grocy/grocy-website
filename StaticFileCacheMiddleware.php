@@ -1,9 +1,8 @@
 <?php
 
+use Psr\Http\Message\ResponseInterface as Response;
 use Psr\Http\Message\ServerRequestInterface as Request;
 use Psr\Http\Server\RequestHandlerInterface as RequestHandler;
-use Psr\Http\Message\ResponseInterface as Response;
-use WyriHaximus\HtmlCompress\Factory;
 use voku\helper\HtmlMin;
 
 class StaticFileCacheMiddleware
@@ -34,13 +33,12 @@ class StaticFileCacheMiddleware
 		$htmlMin->doOptimizeViaHtmlDomParser(true);
 		$htmlMin->doRemoveWhitespaceAroundTags(true);
 		$htmlMin->doRemoveOmittedHtmlTags(false);
-		$htmlCompressor = Factory::constructSmallest()->withHtmlMin($htmlMin);
 
 		// Don't compress the changelog feed (RSS/XML)
 		$data = $response->getBody();
 		if ($path != '/changelog/feed')
 		{
-			$data = $htmlCompressor->compress($data);
+			$data = $htmlMin->minify($data);
 		}
 		file_put_contents($staticFilePath, $data);
 

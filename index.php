@@ -16,7 +16,7 @@ $app = AppFactory::create();
 $container = $app->getContainer();
 $container->set('view', function (Container $container)
 {
-	return new Slim\Views\Blade(__DIR__ . '/views', __DIR__ . '/data/viewcache');
+	return new SlimBladeView(__DIR__ . '/views', __DIR__ . '/data/viewcache');
 });
 
 // Routes
