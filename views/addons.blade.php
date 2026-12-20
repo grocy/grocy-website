@@ -159,16 +159,6 @@
 			<hr class="my-3 py-0">
 
 			<div>
-				<h5>linuxserver/docker-grocy (LinuxServer.io)</h5>
-				A container for Grocy - the ERP application for your kitchen<br>
-				<a class="btn btn-secondary btn-sm mt-2"
-					href="https://github.com/linuxserver/docker-grocy"
-					target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
-			</div>
-
-			<hr class="my-3 py-0">
-
-			<div>
 				<h5>custom-components/grocy</h5>
 				Custom Grocy integration for Home Assistant<br>
 				<a class="btn btn-secondary btn-sm mt-2"

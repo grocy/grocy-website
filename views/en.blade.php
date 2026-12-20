@@ -172,8 +172,6 @@
 				data-slide-to="3"></li>
 			<li data-target="#top-addons-carousel"
 				data-slide-to="4"></li>
-			<li data-target="#top-addons-carousel"
-				data-slide-to="5"></li>
 		</ol>
 		<div class="carousel-inner">
 			<div class="container alert alert-dark rounded-0">
@@ -210,28 +208,6 @@
 										alt="Grocy Desktop"
 										title="Grocy Desktop"
 										class="feature-image img-fluid"></a>
-							</div>
-						</div>
-					</div>
-
-					<div id="docker"
-						class="carousel-item">
-						<div class="row align-items-center d-flex">
-							<div class="col">
-								<h6 class="my-0"><span class="badge badge-info">Community contribution</span></h6>
-								<h1>LinuxServer.io Docker Image</h1>
-								<p class="lead fs-2">A container for Grocy - the ERP application for your kitchen.</p>
-								<p class="mb-2">
-									<a class="btn btn-sm btn-secondary"
-										href="https://hub.docker.com/r/linuxserver/grocy"
-										target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Docker Hub</a>
-									<a class="btn btn-sm btn-secondary"
-										href="https://docs.linuxserver.io/images/docker-grocy/"
-										target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Documentation</a>
-									<a class="btn btn-sm btn-secondary"
-										href="https://github.com/linuxserver/docker-grocy"
-										target="_blank"><i class="fa-brands fa-github"></i> Source on GitHub</a>
-								</p>
 							</div>
 						</div>
 					</div>
